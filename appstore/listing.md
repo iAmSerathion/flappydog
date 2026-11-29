@@ -1,6 +1,6 @@
 # App Store listing
 
-What App Store Connect holds for version 1.0 (submitted for review on 26 Nov 2026 with build 4). Primary language is German. The published name must not contain "Flappy" (legal advice): users see "Sky Pup" everywhere, while the project, code and bundle ID `com.socivolve.flappydog` keep the internal name Flappy Dog.
+What App Store Connect holds for version 1.0 (build 4). It was submitted on 26 Nov 2026, resubmitted with review notes on 27 Nov, approved and released: status "Bereit für Vertrieb" (live) as of 29 Nov 2026. Primary language is German. The published name must not contain "Flappy" (legal advice): users see "Sky Pup" everywhere, while the project, code and bundle ID `com.socivolve.flappydog` keep the internal name Flappy Dog.
 
 ## Name (max 30)
 
@@ -43,7 +43,7 @@ Both pages live in the Proudly Small website repo (`src/routes/apps.sky-pup.*.ts
 - Copyright: 2026 Nicolai Clöß
 - Build: 4 (1.0)
 - Release: manual, after approval
-- App Review: no sign-in; notes: "No login, no network, no data collected. Tap anywhere to fly. Relaxed mode (wider gaps) can be turned on in Settings."
+- App Review: no sign-in; notes: the answers to Apple's guideline 2.1 questions in `appstore/review-notes.md`, plus a screen recording as attachment
 
 ## App information
 
@@ -60,7 +60,7 @@ No data collected (published).
 - Free
 - 173 countries: all except South Korea (needs a game rating number) and mainland China (needs a game licence)
 - Not offered on Apple Silicon Macs or Apple Vision Pro
-- EU trader status: trader (address as in the Proudly Small Impressum); Apple's check was still pending at submission
+- EU trader status: trader (address as in the Proudly Small Impressum); Apple's DSA check still "In Prüfung" on 29 Nov 2026, so the app may not show in the 27 EU countries until it is confirmed
 
 ## Screenshots
 
