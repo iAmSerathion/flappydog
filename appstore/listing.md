@@ -60,7 +60,7 @@ No data collected (published).
 - Free
 - 173 countries: all except South Korea (needs a game rating number) and mainland China (needs a game licence)
 - Not offered on Apple Silicon Macs or Apple Vision Pro
-- EU trader status: trader (address as in the Proudly Small Impressum); Apple's DSA check still "In Prüfung" on 29 Nov 2026, so the app may not show in the 27 EU countries until it is confirmed
+- EU trader status: trader (address as in the Proudly Small Impressum); verified by Apple (DSA) on 1 Dec 2026. Until then the app was live only outside the EU; since then it is in the EU stores too
 
 ## Screenshots
 
